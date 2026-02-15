@@ -1,5 +1,3 @@
-package logger;
-
 public class DebugHandler extends Handler  {
 
 	@Override

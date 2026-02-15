@@ -1,7 +1,4 @@
-package logger;
-
 public class Configuration {
-
 	private static final Handler info = new InfoHandler();
 	private static final Handler warn = new WarnHandler();
 	private static final Handler error = new ErrorHandler();

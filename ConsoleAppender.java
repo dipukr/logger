@@ -1,7 +1,4 @@
-package logger;
-
 public class ConsoleAppender implements Appender {
-	
 	private Formatter formatter;
 	
 	public ConsoleAppender(Formatter formatter) {

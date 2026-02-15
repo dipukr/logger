@@ -1,5 +1,3 @@
-package logger;
-
 public class InfoHandler extends Handler {
 
 	@Override

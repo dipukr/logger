@@ -1,7 +1,4 @@
-package logger;
-
 public class Logger {
-	
 	private static final Logger INSTANCE = new Logger();
 	private Handler handlers;
 	

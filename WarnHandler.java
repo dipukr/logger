@@ -1,5 +1,3 @@
-package logger;
-
 public class WarnHandler extends Handler {
 
 	@Override

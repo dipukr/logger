@@ -1,5 +1,3 @@
-package logger;
-
 public class ErrorHandler extends Handler {
 
 	@Override

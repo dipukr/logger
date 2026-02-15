@@ -1,13 +1,10 @@
-package logger;
-
 import java.io.BufferedWriter;
 import java.io.FileWriter;
 import java.io.IOException;
 
 public class FileAppender implements Appender  {
-
-	private Formatter formatter;
 	private BufferedWriter writer;
+	private Formatter formatter;
 	
 	public FileAppender(Formatter formatter, String fileName) {
 		this.formatter = formatter;

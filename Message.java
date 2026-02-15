@@ -1,9 +1,6 @@
-package logger;
-
 public class Message {
-
-	private Level level;
 	private String message;
+	private Level level;
 	private long time;
 	
 	public Message(Level level, String message, long time) {

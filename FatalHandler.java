@@ -1,5 +1,3 @@
-package logger;
-
 public class FatalHandler extends Handler {
 
 	@Override
